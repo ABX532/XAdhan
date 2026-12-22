@@ -79,13 +79,9 @@ python3 -m pip install --upgrade requests pygame pystray pillow desktop-notifier
 Distro Family	         | Install Command
 -----------------------|------------------------------------------------------------------
 Debian / Ubuntu / Mint | sudo apt install -y gir1.2-ayatanaappindicator3-0.1 python3-gi
------------------------|------------------------------------------------------------------
 Fedora / RHEL	         | sudo dnf install -y python3-gobject libayatana-appindicator-gtk3
------------------------|------------------------------------------------------------------
 Arch / Manjaro	       | sudo pacman -S --needed python-gobject libayatana-appindicator
------------------------|------------------------------------------------------------------
 openSUSE	             | sudo zypper install python3-gobject libayatana-appindicator3-1
------------------------|------------------------------------------------------------------
 Alpine	               | sudo apk add py3-gobject3 libayatana-appindicator
 
 If your distro lacks AppIndicator typelibs, run with the Xorg backend:
