@@ -37,7 +37,7 @@ XAdhan/
 Clone the repository and run the setup script for your OS:
 
 ```Bash
-git clone [https://github.com/](https://github.com/)<your-username>/XAdhan.git
+git clone https://github.com/ABX532/XAdhan.git
 cd XAdhan
 ```
 
