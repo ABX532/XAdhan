@@ -1,3 +1,12 @@
+<p align="center">
+ <img src="XAdhanIcon.png" width="200" height="200">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.9+-3776AB?style=flat&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/License-GPL-green">
+</p>   
+
 # 🕌 XAdhan
 
 A lightweight, cross-platform Python prayer time notifier and Adhan player that runs quietly in your system tray. It auto-detects your location, fetches accurate daily prayer times via the **AlAdhan API**, sends persistent desktop notifications with a **Stop Adhan** button, and plays the Adhan automatically.
