@@ -7,13 +7,13 @@
   <img src="https://img.shields.io/badge/License-GPL-green">
 </p>   
 
-# 🕌 XAdhan
+# XAdhan
 
 A lightweight, cross-platform Python prayer time notifier and Adhan player that runs quietly in your system tray. It auto-detects your location, fetches accurate daily prayer times via the **AlAdhan API**, sends persistent desktop notifications with a **Stop Adhan** button, and plays the Adhan automatically.
 
 ---
 
-## ✨ Features
+## Features
 
 * **Auto Location Detection:** Uses IP geolocation (`ipapi.co` / `ip-api.com` fallbacks) to detect your coordinates without manual setup.
 * **Accurate Prayer Times:** Fetches daily schedules from the [AlAdhan API](https://aladhan.com/prayer-times-api) with local daily caching and country-specific calculation methods (e.g., Tunisia method `18`).
@@ -29,20 +29,7 @@ A lightweight, cross-platform Python prayer time notifier and Adhan player that 
 
 ---
 
-## 📁 Project Structure
-
-```text
-XAdhan/
-├── xadhan.py             # Main application script
-├── XAdhanIcon.png        # Custom app & notification icon
-├── setup.sh              # Interactive installer for Linux
-├── setup_mac.sh          # Interactive installer for macOS
-├── setup_windows.ps1     # Interactive installer for Windows
-├── xadhan.log            # Runtime log (generated after launch)
-└── README.md
-```
-
-## 🚀 Quick Setup
+## Quick Setup
 Clone the repository and run the setup script for your OS:
 
 ```Bash
@@ -75,7 +62,7 @@ powershell -ExecutionPolicy Bypass -File .\setup_windows.ps1
 > [!NOTE]
 > During setup, you will be prompted (y/n) to add XAdhan to Autostart, Start Menu / Applications, Desktop, and whether to start it immediately.
 
-## 🧰 Manual Requirements
+## Manual Requirements
 If you prefer installing dependencies manually:
 
 ```Bash
@@ -98,7 +85,7 @@ If your distro lacks AppIndicator typelibs, run with the Xorg backend:
 ```Bash
 PYSTRAY_BACKEND=xorg python3 xadhan.py
 ```
-## 🛠️ Managing the Background Process
+## Managing the Background Process
 ### Linux / macOS
 * **Check if running:**
 
